@@ -6,7 +6,7 @@ hero and per skill, plus live enemy HP bars.
 
 **THIS APP WILL STOP RECEIVING UPDATES ONCE OFFICIAL DPS METER IS RELEASED IN THE GAME**
 
-UPDATE: To stop people from using the older versions, I will enable a feature flag in the that automatically
+UPDATE: To stop people from using the older versions, I will enable a feature flag in them that automatically
 updates this page whenever someone uses any version of the meter before 2.0 rework, adding their nickname to a
 "Wall of Shame". It will come live at 17/12 12:00 (UTC).
 
