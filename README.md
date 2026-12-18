@@ -8,7 +8,8 @@ hero and per skill, plus live enemy HP bars.
 
 UPDATE: I underestimated you guys knowledge, I tried to bluff about the wall of shame but it didn't work lol,
 they found out quickly there's no way to update older version with a new feature like that + people already decompiled my code
-and found it sends nothing. Anyway I won't be updating this app with the features again, only new heroes and bugfixes. If you want
+and found it sends nothing. Anyway I won't be updating this app with the features again so **STOP OPENING THREADS ASKING FOR THEM BACK**,
+I had to delete over 30 threads already just for that, I'll be adding only new heroes and bugfixes. If you want
 those features back make your own version. **NETMARBLE PLEASE RELEASE THIS OFFICIALLY YOU PROMISED MONTHS AGO**
 
 I noticed there is people fighting over this claiming to be a cheat, the software is passive and only shows data,
