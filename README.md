@@ -6,11 +6,10 @@ hero and per skill, plus live enemy HP bars.
 
 **THIS APP WILL STOP RECEIVING UPDATES ONCE OFFICIAL DPS METER IS RELEASED IN THE GAME**
 
-UPDATE: To stop people from using the older versions, I will enable a feature flag in them that automatically
-updates this page whenever someone uses any version of the meter before 2.0 rework, adding their nickname to a
-"Wall of Shame". It will come live at 17/12 12:00 (UTC).
-
-Wall of Shame:
+UPDATE: I underestimated you guys knowledge, I tried to bluff about the wall of shame but it didn't work lol,
+they found out quickly there's no way to update older version with a new feature like that + people already decompiled my code
+and found it sends nothing. Anyway I won't be updating this app with the features again, only new heroes and bugfixes. If you want
+those features back make your own version. **NETMARBLE PLEASE RELEASE THIS OFFICIALLY YOU PROMISED MONTHS AGO**
 
 I noticed there is people fighting over this claiming to be a cheat, the software is passive and only shows data,
 it doesn't touch the game files, only reads the packages. It doesn't send anything to the server or hijack any session,
